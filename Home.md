@@ -41,8 +41,20 @@ cd target
 java -jar poli-0.12.2.jar
 ```
 
+## Get started
 
 Open http://localhost:6688/poli in chrome
 ## License
+
+## Features
+### Login in
+### Create datasource
+### Create Table
+### Insert 
+### Select
+### Update
+### Delete
+
+
 
 MIT License
