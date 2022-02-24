@@ -44,7 +44,7 @@ java -jar poli-0.12.2.jar
 ## Get started
 
 Open http://localhost:6688/poli in chrome
-## License
+
 
 ## Features
 ### Login in
@@ -56,5 +56,5 @@ Open http://localhost:6688/poli in chrome
 ### Delete
 
 
-
-## MIT License
+## License
+MIT License
