@@ -115,6 +115,7 @@ SQL Type                    | Status     | SQL Type            | Status
 **SQL inner join**                  | ```DONE```  | **SQL right join**    | ```DONE``` 
 **SQL left join**                 | ```DONE```       | **--**       | ```DONE``` 
 
-
+## Link
+Visit http://47.117.169.27:6688/poli to enjoy it
 ## License
 MIT License
