@@ -71,33 +71,35 @@ we need to add the database address first(including user password, etc.).
 
 Because it is an encrypted database, we need to specify which columns need to be encrypted and the encryption function (for example, whether the string supports fuzzy query).    
 At present, we only support varchar and int types. When creating a table, we need to input in a fixed format  
+
+
+<img width="577" alt="Screen Shot 2022-02-25 at 4 26 39 PM" src="https://user-images.githubusercontent.com/18592060/155681575-cdbcb9ab-f3e9-492e-825a-52e38f6d03e2.png">
+
+   
 example
 
 ```sh
 create table if not exists test(
-              id_card varchar(40), name varchar(20), age int, sex varchar(5),
-              score int, nick_name varchar(20), comments varchar(200))
+         id_card varchar(40), name varchar(20), age int, sex varchar(5),
+         score int, nick_name varchar(20), comments varchar(200))
 ```
 
 ```sh
-      {
-            "id_card": {
-                "fuzzy": True,
-                "arithmetic": False,
-            },
-            "name": {
-                "fuzzy": True,
-                "arithmetic": False
-            },
-            "age": {
-                "fuzzy": False,
-                "arithmetic": False
-            }
-        }
+{
+  "id_card": {
+    "fuzzy": True,
+    "arithmetic": False
+  },
+  "name": {
+    "fuzzy": True,
+    "arithmetic": False
+  },
+  "age": {
+    "fuzzy": False,
+    "arithmetic": False
+  }
+}
 ```
-
-<img width="577" alt="Screen Shot 2022-02-25 at 4 26 39 PM" src="https://user-images.githubusercontent.com/18592060/155681575-cdbcb9ab-f3e9-492e-825a-52e38f6d03e2.png">
- 
 
 ### Insert 
 ### Select
