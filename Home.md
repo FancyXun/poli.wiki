@@ -101,10 +101,19 @@ create table if not exists test(
 }
 ```
 
-### Insert 
-### Select
-### Update
-### Delete
+### SQL command Support
+SQL Type                    | Status     | SQL Type            | Status                                                                                                                                           
+----------------------------- |------------|---------------------| --------------
+**SQL select**                 | ```DONE``` | **SQL limit**      | ```DONE``` 
+**SQL distinct**                 | ```DONE``` | **SQL drop**        | ```DONE``` 
+**SQL where**                 | ```DONE``` | **SQL create table**          | ```DONE``` 
+**SQL and & or**                | ```DONE``` | **SQL count**       | ```DONE``` 
+**SQL order by**               | ```DONE``` | **SQL max**         | ```DONE```
+**SQL insert**               | ```DONE``` | **SQL min**         | ```DONE``` 
+**SQL update**                 | ```DONE``` | **SQL like**        | ```DONE``` 
+**SQL delete**                 | ```DONE``` | **SQL join**      | ```DONE``` 
+**SQL inner join**                  | TODO(low)  | **SQL group by**    | ```DONE``` 
+**SQL left join**                 | ```DONE```       | **SQL right join**       | ```DONE``` 
 
 
 ## License
