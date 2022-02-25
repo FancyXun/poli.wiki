@@ -14,7 +14,7 @@ EulerDB has the performance of writing millions of time series data in seconds, 
 EulerDB introduces the proxy mechanism, which can support the intervention of multiple background databases at the same time. By rewriting the plaintext SQL, encrypt the data and then insert it into the background database
 
 ## Requirements
-
+Poli is built using Apache Maven and npm
 ```sh
 npm
 maven
