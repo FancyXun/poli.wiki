@@ -3,18 +3,18 @@ Welcome to the poli wiki!
 
 # **Poli**
 
-Poli is an easy-to-use SQL reporting application built for SQL lovers!
+`Poli` is an easy-to-use SQL reporting application built for SQL lovers!
 
-We take the EulerDB as our back-end database. EulerDB is a high-performance, low-cost, stable and reliable encrypted database service. Under the condition of ensuring the security and efficiency of data, it supports the retrieval and calculation of cipher text data, and supports common traditional database functions, including equivalent query, Boolean query, aggregation query, range query, fuzzy query and sorting query.
+We take the `EulerDB` as our back-end database. `EulerDB` is a high-performance, low-cost, stable and reliable encrypted database service. Under the condition of ensuring the security and efficiency of data, it supports the retrieval and calculation of cipher text data, and supports common traditional database functions, including equivalent query, Boolean query, aggregation query, range query, fuzzy query and sorting query.
 
-The lexical parsing, syntax parsing, execution plan generation, transaction acid and data storage related to the query task of EulerDB inherit the capabilities of the original database.
+The lexical parsing, syntax parsing, execution plan generation, transaction acid and data storage related to the query task of `EulerDB` inherit the capabilities of the original database.
 
-EulerDB has the performance of writing millions of time series data in seconds, and provides efficient encryption algorithm, low-cost storage, visual query results and other functions for the original data,
+`EulerDB` has the performance of writing millions of time series data in seconds, and provides efficient encryption algorithm, low-cost storage, visual query results and other functions for the original data,
 
-EulerDB introduces the proxy mechanism, which can support the intervention of multiple background databases at the same time. By rewriting the plaintext SQL, encrypt the data and then insert it into the backend database
+`EulerDB` introduces the proxy mechanism, which can support the intervention of multiple background databases at the same time. By rewriting the plaintext SQL, encrypt the data and then insert it into the backend database
 
 ## Requirements
-Poli is built using Apache Maven and npm
+`Poli` is built using Apache Maven and npm
 ```sh
 npm
 maven
@@ -49,13 +49,13 @@ Open http://localhost:6688/poli in chrome
 ## Features
 ### Login in
 
-When you log in poli for the first time, you need to change the password.    
+When you log in `Poli` for the first time, you need to change the password.    
 We have provided an admin account (password: adminadmin) 
 
 <img width="431" alt="Screen Shot 2022-02-25 at 4 02 31 PM" src="https://user-images.githubusercontent.com/18592060/155678026-4724fc21-1f32-4d17-95d0-d548cce9a676.png">  
 
 ### Create datasource   
-After logging in, You would see the navigation bar look like bellow.  
+After logging in, you would see the navigation bar bellow.  
 
 <img width="709" alt="Screen Shot 2022-02-25 at 4 26 10 PM" src="https://user-images.githubusercontent.com/18592060/155681311-46f49764-69e2-4430-b485-dd663e2e1d4b.png">
    
@@ -70,7 +70,7 @@ We need to add the database address first(including user password, etc.).
 ### Create Table
 
 It is an encrypted database, so we need to specify which columns need to be encrypted and the encryption function (for example, whether the string type column need support fuzzy query).    
-At present, we only support varchar and int types. When creating a table, you need to write the correct creating table sql and encrypted columns information in json format 
+At present, we only support `VARCHAR` and `INT` types. When creating a table, you need to write the correct creating table sql and encrypted columns information in json format 
 
 
 <img width="577" alt="Screen Shot 2022-02-25 at 4 26 39 PM" src="https://user-images.githubusercontent.com/18592060/155681575-cdbcb9ab-f3e9-492e-825a-52e38f6d03e2.png">
@@ -100,7 +100,7 @@ create table if not exists test(
   }
 }
 ```
-In the above example, 'id_card', 'name' and 'age ' would be encrypted in database. When the 'fuzzy' is true, it means this column support like command. Now we only support fuzzy search in encrypted varchar type column. We don't support arithmetic yet, so it must be false.   
+In the above example, `id_card`, `name` and `age` would be encrypted in database. When the `fuzzy` is true, it means this column support like command. Now we only support `fuzzy` search in encrypted `VARCHAR` type column. We don't support `arithmetic` yet, so it must be false.   
 
 ### SQL command Support
 SQL Type                    | Status     | SQL Type            | Status                                                                                                                                           
