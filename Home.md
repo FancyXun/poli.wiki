@@ -48,14 +48,56 @@ Open http://localhost:6688/poli in chrome
 
 ## Features
 ### Login in
-<img width="431" alt="Screen Shot 2022-02-25 at 4 02 31 PM" src="https://user-images.githubusercontent.com/18592060/155678026-4724fc21-1f32-4d17-95d0-d548cce9a676.png">
+
+When you log in poli for the first time, you need to change your password.    
+We also provide an admin account (password: adminadmin) 
+
+<img width="431" alt="Screen Shot 2022-02-25 at 4 02 31 PM" src="https://user-images.githubusercontent.com/18592060/155678026-4724fc21-1f32-4d17-95d0-d548cce9a676.png">  
+
+### Create datasource   
+After logging in, You'll see the navigation bar look like this.  
+
+<img width="709" alt="Screen Shot 2022-02-25 at 4 26 10 PM" src="https://user-images.githubusercontent.com/18592060/155681311-46f49764-69e2-4430-b485-dd663e2e1d4b.png">
+   
+    
+we need to add the database address first(including user password, etc.).       
 
 
-### Create datasource
-<img width="1713" alt="Screen Shot 2022-02-25 at 3 58 17 PM" src="https://user-images.githubusercontent.com/18592060/155678078-86b62324-4d94-47df-b899-5225b7927e4c.png">
+<img width="373" alt="Screen Shot 2022-02-25 at 4 26 26 PM" src="https://user-images.githubusercontent.com/18592060/155681449-250d476f-d8be-401e-a620-e5437d0fb527.png">
+
+
 
 ### Create Table
-<img width="1717" alt="Screen Shot 2022-02-25 at 3 58 40 PM" src="https://user-images.githubusercontent.com/18592060/155678129-6db87ac9-79c8-4883-914d-d88e59b7f21f.png">
+
+Because it is an encrypted database, we need to specify which columns need to be encrypted and the encryption function (for example, whether the string supports fuzzy query).    
+At present, we only support varchar and int types. When creating a table, we need to input in a fixed format  
+example
+
+```sh
+create table if not exists test(
+              id_card varchar(40), name varchar(20), age int, sex varchar(5),
+              score int, nick_name varchar(20), comments varchar(200))
+```
+
+```sh
+      {
+            "id_card": {
+                "fuzzy": True,
+                "arithmetic": False,
+            },
+            "name": {
+                "fuzzy": True,
+                "arithmetic": False
+            },
+            "age": {
+                "fuzzy": False,
+                "arithmetic": False
+            }
+        }
+```
+
+<img width="577" alt="Screen Shot 2022-02-25 at 4 26 39 PM" src="https://user-images.githubusercontent.com/18592060/155681575-cdbcb9ab-f3e9-492e-825a-52e38f6d03e2.png">
+ 
 
 ### Insert 
 ### Select
