@@ -112,8 +112,8 @@ SQL Type                    | Status     | SQL Type            | Status
 **SQL insert**               | ```DONE``` | **SQL min**         | ```DONE``` 
 **SQL update**                 | ```DONE``` | **SQL like**        | ```DONE``` 
 **SQL delete**                 | ```DONE``` | **SQL join**      | ```DONE``` 
-**SQL inner join**                  | TODO(low)  | **SQL group by**    | ```DONE``` 
-**SQL left join**                 | ```DONE```       | **SQL right join**       | ```DONE``` 
+**SQL inner join**                  | ```DONE```  | **SQL right join**    | ```DONE``` 
+**SQL left join**                 | ```DONE```       | **--**       | ```DONE``` 
 
 
 ## License
