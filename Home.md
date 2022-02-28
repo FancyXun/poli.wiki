@@ -123,6 +123,40 @@ SQL Type                    | Status     | SQL Type            | Status
    **insert into test(id) values ('dg')  ❌**.    
    **select * from test where id like "rax%fpb%" ✅**.    
    **select * from test where id like "ra%"  ❌**.
+2. `Poli` does not support the batch insert at one time, but you could achieve this through a simple script(python or any others) bellow.   
+```sh
+
+db_host = '127.0.0.1'
+db = 'points'
+user = 'root'
+password = '111'
+port = 3306
+
+proxy_host = 'localhost'
+
+content = {
+    'host': db_host, 'db': db,
+    'user': user, 'password': password,
+    'port': port
+}
+
+table = 'test'
+insert_rows = 1000
+for i in range(insert_rows):
+    query = 'insert into {}(id_card, name, age, sex, score, nick_name, comments) values ( "' + str(
+        random.randint(1000000000000000000, 1000000000000000000000000)) + '","' + ''.join(
+        random.sample('zyxwvutsrqponmlkjihgfedcba', 10)) + '",' + str(
+        random.randint(10000000, 100000000)) + ', "' + ''.join(
+        random.sample('fm', 1)) + '",' + str(random.randint(60, 100)) + ',"' + ''.join(
+        random.sample('zyxwvutsrqponmlkjihgfedcba', 10)) + '","' + ''.join(
+        random.sample('zyxwvutsrqpondgsghgsfgyftuywiecvdbhsbdhgshfdgsgfysgmlkjihgfedcba', 30)) + '")'
+    content['query'] = query.format(table)
+    json_data = json.dumps(content)
+    requests.post('http://{}:8888/query'.format(proxy_host), json_data)
+
+
+print("-" * 50 + "select test" + "-" * 50)
+```
 
 ## Online demo
 Visit http://47.117.169.27:6688/poli to enjoy it
