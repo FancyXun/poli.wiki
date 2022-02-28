@@ -117,7 +117,7 @@ SQL Type                    | Status     | SQL Type            | Status
 **SQL left join**                 | ```DONE```       | **--**       | ```DONE``` 
 
 ❗ **note**. 
-1. The encrypted fuzzy query(`like` command) only supports English characters at present, the length of characters(like or insert) need to be >=3 when the column needs to be encrypted and fuzzy queried.  
+1. The encrypted fuzzy query(`like` command) only supports English characters at present, the length of characters(like or insert) need to be **>=3** when the column needs to be encrypted and fuzzy queried.  
    **Assume this column named id is encrypted and it need to be supported for like statement**.  
    **insert into test(id) values ('dghsghdgsf') ✅**.    
    **insert into test(id) values ('dg')  ❌**.    
