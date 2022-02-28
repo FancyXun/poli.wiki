@@ -125,7 +125,6 @@ SQL Type                    | Status     | SQL Type            | Status
    **select * from test where id like "ra%"  ❌**.
 2. `Poli` does not support the batch insert at one time, but you could achieve this through a simple script(python or any others) bellow.   
 ```sh
-
 db_host = '127.0.0.1'
 db = 'points'
 user = 'root'
@@ -153,9 +152,6 @@ for i in range(insert_rows):
     content['query'] = query.format(table)
     json_data = json.dumps(content)
     requests.post('http://{}:8888/query'.format(proxy_host), json_data)
-
-
-print("-" * 50 + "select test" + "-" * 50)
 ```
 
 ## Online demo
