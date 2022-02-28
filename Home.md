@@ -118,9 +118,11 @@ SQL Type                    | Status     | SQL Type            | Status
 
 ❗ **note**. 
 1. The encrypted fuzzy query(`like` command) only supports English characters at present, the length of characters(like or insert) need to be >=3 when the column needs to be encrypted and fuzzy queried.  
-   **eg:**    
-   **select * from test where name like "rax%fpb%" ✅**.    
-   **select * from test where name like "ra%"  ❌**.
+   **Assume this column named id is encrypted and it need to be supported for like statement**.  
+   **insert into test(id) values ('dghsghdgsf') ✅**.    
+   **insert into test(id) values ('dg')  ❌**.    
+   **select * from test where id like "rax%fpb%" ✅**.    
+   **select * from test where id like "ra%"  ❌**.
 
 ## Online demo
 Visit http://47.117.169.27:6688/poli to enjoy it
