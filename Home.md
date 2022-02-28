@@ -116,6 +116,12 @@ SQL Type                    | Status     | SQL Type            | Status
 **SQL inner join**                  | ```DONE```  | **SQL right join**    | ```DONE``` 
 **SQL left join**                 | ```DONE```       | **--**       | ```DONE``` 
 
+❗ **note**. 
+1. The encrypted fuzzy query(`like` command) only supports English characters at present, the length of characters(like or insert) need to be >=3 when the column needs to be encrypted and fuzzy queried.  
+   **eg:**    
+   **select * from test where name like "rax%fpb%" ✅**.    
+   **select * from test where name like "ra%"  ❌**.
+
 ## Online demo
 Visit http://47.117.169.27:6688/poli to enjoy it
 ## License
