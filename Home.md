@@ -88,19 +88,19 @@ create table if not exists test(
 {
   "id_card": {
     "fuzzy": True,
-    "arithmetic": False
+    "key": "abcdefgpoints1"
   },
   "name": {
     "fuzzy": True,
-    "arithmetic": False
+    "key": "abcdefgpoints2"
   },
   "age": {
     "fuzzy": False,
-    "arithmetic": False
+    "key": "abcdefgpoints3"
   }
 }
 ```
-In the above example, `id_card`, `name` and `age` would be encrypted in database. When the `fuzzy` is true, it means this column support `like` command. Now we only support fuzzy search in encrypted `VARCHAR` type column. We don't support `arithmetic` yet, so it must be false.   
+In the above example, `id_card`, `name` and `age` would be encrypted in database. When the `fuzzy` is true, it means this column support `like` command. Now we only support fuzzy search in encrypted `VARCHAR` type column.   
 
 ### SQL command Support
 SQL Type                    | Status     | SQL Type            | Status                                                                                                                                           
