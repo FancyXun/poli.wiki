@@ -133,7 +133,7 @@ db_host = '127.0.0.1'
 db = 'points'
 user = 'root'
 password = '111'
-port = 3306
+port = 3308
 
 proxy_host = 'localhost'
 
